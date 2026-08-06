@@ -17,5 +17,6 @@ if __name__ == "__main__":
     print("Subtract:", subtract(5, 3))
     print("multiply:", multiply(10,9))
     print("divided:", divide(10,2))
+    print("Experiment successful!")
 
  
