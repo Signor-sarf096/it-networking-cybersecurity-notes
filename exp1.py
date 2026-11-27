@@ -1,12 +1,8 @@
-# main.py
-from fastapi import FastAPI   # Import FastAPI class
+from fastapi import FastAPI
 
-app = FastAPI()               # Create an app instance
+app = FastAPI(title="Learning Lab", version="1.0.0")
 
-# Define a GET endpoint at "/"
+
 @app.get("/")
-def home():
-    return {"message": "Hello, FastAPI!"}
-#hey so this is a  change to check  for github working or nto right now
-#this is an experimentals only, do not try this  at home.
-wefefewfw
+def home() -> dict[str, str]:
+    return {"message": "Hello from a local FastAPI learning lab."}

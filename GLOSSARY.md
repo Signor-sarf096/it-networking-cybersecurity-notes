@@ -1,0 +1,34 @@
+# Glossary
+
+- **ACL:** rules that allow/deny traffic or operations.
+- **AEAD:** authenticated encryption with associated data; protects ciphertext and selected unencrypted metadata.
+- **AP:** wireless access point connecting clients to a network.
+- **ARP:** IPv4 neighbor resolution on a local link.
+- **Authentication:** proof used to verify identity.
+- **Authorization:** decision about permitted action.
+- **CIDR:** prefix notation for an IP network, e.g. `/24`.
+- **Ciphertext:** encrypted representation of plaintext.
+- **Control plane:** logic computing/distributing forwarding state.
+- **Data plane:** logic forwarding packets/frames.
+- **DHCP:** protocol leasing network configuration.
+- **DNS:** distributed naming system mapping names to records.
+- **EtherChannel:** aggregation of physical Ethernet links.
+- **Hash:** fixed-length digest; not encryption.
+- **HMAC:** keyed message authentication code based on a hash construction.
+- **IPAM:** IP address management inventory/plan.
+- **MAC address:** link-layer identifier; not a reliable user identity.
+- **MFA:** authentication using multiple independent factors.
+- **MTU:** maximum packet size carried by a link without fragmentation there.
+- **NAT:** address/port translation across network domains.
+- **NIST CSF:** framework organizing cybersecurity risk outcomes.
+- **Nonce:** value intended for single/constrained use in a cryptographic algorithm.
+- **OSPF:** link-state interior routing protocol; CCNA includes single-area OSPFv2.
+- **PKI:** infrastructure for issuing, validating, managing certificates/keys.
+- **RAG:** retrieve relevant sources and provide them as model context.
+- **RPO/RTO:** acceptable data loss / acceptable recovery duration.
+- **STP:** protocol family preventing Layer 2 switching loops.
+- **TLS:** protocol protecting application traffic and authenticating identity under a trust model.
+- **Threat/vulnerability/risk:** possible source of harm / weakness / uncertain likelihood-impact combination.
+- **Trunk:** switch link carrying multiple tagged VLANs.
+- **VLAN:** logical Layer 2 broadcast domain.
+- **VPN:** protected tunnel; security depends on protocol, identity, keys, endpoints.
